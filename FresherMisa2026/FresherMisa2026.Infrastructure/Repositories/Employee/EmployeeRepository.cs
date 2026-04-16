@@ -147,7 +147,7 @@ namespace FresherMisa2026.Infrastructure.Repositories
 
 
             sw.Stop();
-            // Log rõ để so sánh có/không index
+            // Log rõ để so sánh có/không index nếu có index thì tốc độ sẽ rất nhanh < 50ms, nếu không có index thì sẽ chậm hơn nhiều > 200ms, còn nếu có index nhưng vẫn chậm thì sẽ là cảnh báo
             var icon = sw.ElapsedMilliseconds < 50 ? "✅" : sw.ElapsedMilliseconds < 200 ? "⚠️" : "❌";
             Console.WriteLine($"""
     ───────────────────────────────────────
